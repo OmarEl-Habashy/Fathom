@@ -1,0 +1,6 @@
+/* Theme tokens. Swap a block to re-theme every screen; components only read these names. */
+.builder{--page:#9ad4ee;--panel:#ffffff;--ink:#14202b;--soft:#46596a;--line:#14202b;--signal:#ffd400;--on-signal:#14202b;--bad:#b91f31;--bad-bg:#ffdfe0;--wait:#4a5b67;--wait-bg:#e1e9ed;--good:#17663a;--good-bg:#d3f2dd;--deep:#146691;--on-deep:#ffffff;--code:#eef6fa;--display:"Pixelify Sans Variable","Pixelify Sans",system-ui,sans-serif;--body:"Atkinson Hyperlegible",system-ui,sans-serif;--mono:"JetBrains Mono Variable","JetBrains Mono",ui-monospace,monospace;--edge:3px;--gap:20px}
+.dev{--page:#ffffff;--panel:#ffffff;--ink:#111111;--soft:#5c5c5c;--line:#d9d9d6;--signal:#ffd400;--on-signal:#111111;--mute:#efefec;--display:"Archivo Variable","Archivo",system-ui,sans-serif;--body:var(--display);--mono:"JetBrains Mono Variable","JetBrains Mono",ui-monospace,monospace;--edge:1px;--gap:24px}
+/* Blank wireframe: same components, no brand. */
+.app.blank{--page:#f4f4f4;--panel:#ffffff;--ink:#333333;--soft:#777777;--line:#b5b5b5;--signal:#d0d0d0;--on-signal:#333333;--bad:#555;--bad-bg:#e4e4e4;--wait:#555;--wait-bg:#e4e4e4;--good:#555;--good-bg:#e4e4e4;--deep:#dcdcdc;--on-deep:#333;--code:#f0f0f0;--mute:#ececec;--display:"Inter",sans-serif;--body:"Inter",sans-serif;--mono:"Inter",sans-serif}
+.app.blank .scene{filter:grayscale(1) contrast(.25) brightness(1.5)}

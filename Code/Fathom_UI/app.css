@@ -1,0 +1,18 @@
+*{box-sizing:border-box;min-width:0}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.5 Archivo,"Archivo Variable",system-ui,sans-serif;color:#111;background:#fff;overflow-x:clip}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3,h5,p,ol,ul,dl,dd,figure{margin:0;padding:0}ol,ul{list-style:none}
+#shell{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:8px 20px;background:#111;color:#fff;font-size:14px}
+#shell p{margin-right:auto}#shell span{color:#c4c4c4}
+#shell div{display:flex;border:1px solid #6b6b6b}#shell button{min-height:44px;padding:0 16px;border:0;background:none;color:#fff;font-weight:600}
+#shell button[aria-pressed=true]{background:#fff;color:#111}#shell .reset{color:#c4c4c4;font-weight:400;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+#toast{position:fixed;left:50%;bottom:24px;translate:-50% 90px;visibility:hidden;max-width:min(440px,90vw);padding:14px 20px;background:#111;color:#fff;font-weight:600;transition:translate .25s,visibility .25s;z-index:9}#toast.show{translate:-50% 0;visibility:visible}
+:focus-visible{outline:3px solid #0b63ce;outline-offset:3px}#shell :focus-visible{outline-color:#fff}
+.app{container:app/inline-size;background:var(--page);color:var(--ink);font-family:var(--body);min-height:calc(100vh - 62px);display:flex;flex-direction:column}
+.app main{flex:1;display:flex;flex-direction:column}
+.scene{display:block;width:100%;image-rendering:pixelated}
+.nb{white-space:nowrap}pre,.scroll{overflow-x:auto}
+body[data-size=phone]{background:#dcdcd9}body[data-size=phone] #stage{display:flex;justify-content:center;gap:36px;padding:32px 20px;flex-wrap:wrap}
+body[data-size=phone] .app{width:390px;height:800px;min-height:0;overflow:auto;border:10px solid #111;border-radius:44px;flex:none;box-sizing:content-box;scrollbar-width:none}
+@media(max-width:900px){body[data-size=phone]{background:none}body[data-size=phone] #stage{padding:0}body[data-size=phone] .app{width:100%;height:auto;border:0;border-radius:0;box-sizing:border-box}}
+@media(max-width:600px){#shell{padding:8px 12px}#shell p span{display:none}#shell p{width:100%}#shell div button{padding:0 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
