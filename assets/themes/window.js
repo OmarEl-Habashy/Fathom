@@ -34,17 +34,19 @@ export const html = String.raw`
 </sc-if>
 
 <sc-if value="{{ open }}">
-<div style="position: absolute; left: 20px; right: 20px; bottom: 24px; background: #fdfefe; box-shadow: 0 -6px 0 #14202b, 0 6px 0 #14202b, -6px 0 0 #14202b, 6px 0 0 #14202b; animation: print 1s steps(20) 1.1s backwards">
-<p style="margin: 0; display: flex; justify-content: space-between; background: #146691; color: #ffffff; padding: 8px 16px; font-family: 'Pixelify Sans', monospace; font-size: 20px; line-height: 26px"><span>Boarding pass</span><span>Fathom</span></p>
-<div style="padding: 16px 16px 14px; display: flex; gap: 14px; align-items: center">
+<div style="position: absolute; left: 20px; right: 20px; bottom: 14px; background: #fdfefe; box-shadow: 0 -6px 0 #14202b, 0 6px 0 #14202b, -6px 0 0 #14202b, 6px 0 0 #14202b; animation: print 1s steps(20) 1.1s backwards">
+<p style="margin: 0; display: flex; justify-content: space-between; background: #146691; color: #ffffff; padding: 5px 16px; font-family: 'Pixelify Sans', monospace; font-size: 20px; line-height: 26px"><span>Boarding pass</span><span>Fathom</span></p>
+<div style="padding: 12px 16px 10px; display: flex; gap: 14px; align-items: center">
 <div style="flex: none; width: 104px; height: 112px; overflow: hidden; background: #9ad4ee; box-shadow: inset 0 0 0 4px #14202b; position: relative"><img src="{{ face }}" alt="" style="position: absolute; left: -11px; top: -2px; width: 120px; height: 120px"><span style="position: absolute; inset: 0; box-shadow: inset 0 0 0 4px #14202b"></span></div>
 <h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 33px; line-height: 35px">Welcome aboard, {{ name }}!</h1>
 </div>
 <div style="padding: 0 16px"><sc-if value="{{ friend }}"><p style="margin: 0; font-size: 17px; line-height: 23px">It's you! You're invited to our grad project, <b>Fathom</b>, and the trip isn't the same without you.</p></sc-if>
 <sc-if value="{{ doctor }}"><p style="margin: 0; font-size: 17px; line-height: 23px">You're invited to our graduation project, <b>Fathom</b>. We'd be honoured to have you with us.</p></sc-if></div>
-<div style="margin: 14px 0; border-top: 6px dotted #14202b"></div>
+<div style="margin: 10px 0; border-top: 6px dotted #14202b"></div>
 <p style="margin: 0; padding: 0 16px; display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: 16px; line-height: 22px; text-align: center"><span style="flex: 1; background: #fff3b0; padding: 8px 0">Sun 27 Dec</span><span style="flex: 1; background: #fff3b0; padding: 8px 0">10:30</span><span style="flex: 1; background: #fff3b0; padding: 8px 0">Room 202</span></p>
-<div style="padding: 14px 16px 16px"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fathom%20%E2%80%93%20Grad%20Project%201%20discussion&amp;dates=20261227T103000%2F20261227T113000&amp;ctz=Africa%2FCairo&amp;location=Room%20202%2C%20CS&amp;details=Come%20see%20our%20graduation%20project%2C%20Fathom%3A%20could%20it%20be%20shipped%20safely%3F%0A%0AHosted%20by%20Ziad%20Reda%2C%20Marwan%20Ehab%2C%20Omar%20Emad%2C%20AbdulRahman%20Farag%20and%20Abdalrahman%20Hussein." target="_blank" rel="noopener" onClick="{{ say }}" style="display: flex; align-items: center; justify-content: center; box-sizing: border-box; text-decoration: none; border: 0; width: 100%; background: {{ btn }}; box-shadow: inset 0 0 0 4px #14202b; min-height: 54px; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 25px; color: #14202b">{{ btnText }}</a></div>
+<div style="padding: 10px 16px 0"><p style="margin: 0 0 4px; text-align: center; font-size: 16px; line-height: 20px">Hosted by the five of us</p>
+<div style="display: flex; justify-content: space-between"><img src="../assets/faces/abdulrahman.png" alt="AbdulRahman" style="width: 48px; height: 48px; background: #c8313f"><img src="../assets/faces/marwan.png" alt="Marwan" style="width: 48px; height: 48px; background: #c8313f"><img src="../assets/faces/emad.png" alt="Emad" style="width: 48px; height: 48px; background: #c8313f"><img src="../assets/faces/hussein.png" alt="Hussein" style="width: 48px; height: 48px; background: #c8313f"><img src="../assets/faces/ziad.png" alt="Ziad" style="width: 48px; height: 48px; background: #c8313f"></div></div>
+<div style="padding: 12px 16px 14px"><a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fathom%20%E2%80%93%20Grad%20Project%201%20discussion&amp;dates=20261227T103000%2F20261227T113000&amp;ctz=Africa%2FCairo&amp;location=Room%20202%2C%20CS&amp;details=Come%20see%20our%20graduation%20project%2C%20Fathom%3A%20could%20it%20be%20shipped%20safely%3F%0A%0AHosted%20by%20Ziad%20Reda%2C%20Marwan%20Ehab%2C%20Omar%20Emad%2C%20AbdulRahman%20Farag%20and%20Abdalrahman%20Hussein." target="_blank" rel="noopener" onClick="{{ say }}" style="display: flex; align-items: center; justify-content: center; box-sizing: border-box; text-decoration: none; border: 0; width: 100%; background: {{ btn }}; box-shadow: inset 0 0 0 4px #14202b; min-height: 54px; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 25px; color: #14202b">{{ btnText }}</a></div>
 </div>
 <button onClick="{{ again }}" style="position: absolute; right: 12px; top: 0; min-height: 44px; border: 0; background: #14202b; color: #ffffff; padding: 0 14px; font-family: 'Pixelify Sans', monospace; font-size: 18px">Replay</button>
 </sc-if>
@@ -56,7 +58,7 @@ constructor(p) { super(p); this.state = { open: null, coming: false }; }
 renderVals() {
 const team = ['../assets/faces/emad.png', '../assets/faces/abdulrahman.png', '../assets/faces/marwan.png', '../assets/faces/hussein.png', '../assets/faces/ziad.png'];
 const guest = this.props.guest, name = guest.replace(' ', '\u00a0'), open = this.state.open ?? false, coming = this.state.coming, doctor = guest.startsWith('Dr.');
-return { name, face: this.props.face, open, closed: !open, doctor, friend: !doctor, shipTop: open ? 44 : 240, shipMove: open ? 'sail' : 'dock',
+return { name, face: this.props.face, open, closed: !open, doctor, friend: !doctor, shipTop: open ? 20 : 240, shipMove: open ? 'sail' : 'dock',
 crew: team.map((id, i) => ({ src: id, x: 18 + (i % 3) * 125, y: 60 + Math.floor(i / 3) * 144 })),
 btn: coming ? '#8fe0ac' : '#ffd400', btnText: coming ? (doctor ? 'Thank you! See you there' : 'Yes! See you on board!') : (doctor ? "I'll be there" : "I'm coming!"),
 hop: coming ? 'hop .7s steps(10)' : 'none',

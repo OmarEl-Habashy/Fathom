@@ -24,7 +24,7 @@ export const html = String.raw`
 <sc-if value="{{ closed }}">
 <div style="position: absolute; left: 24px; right: 24px; top: 48px; text-align: center">
 <h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 38px; line-height: 40px">We're looking for someone special</h1>
-<p style="margin: 14px 0 0; font-size: 18px; line-height: 25px; color: #cbd8e1">Our boat is searching for the people we really want in the room.</p>
+<p style="margin: 14px 0 0; font-size: 17px; line-height: 23px; color: #cbd8e1">Our boat is searching for the people we really want in the room.</p>
 </div>
 <span aria-hidden="true" style="position: absolute; left: 246px; top: 452px; width: 72px; height: 72px; box-sizing: border-box; border: 6px solid #ffd400; opacity: 0; animation: ping 1.4s steps(8) infinite"></span>
 <button onClick="{{ openIt }}" aria-label="Open the signal" style="position: absolute; left: 254px; top: 460px; width: 56px; height: 56px; border: 0; background: none; padding: 0"><span style="display: block; width: 24px; height: 24px; margin: 16px; background: #ffd400; box-shadow: 0 -8px 0 -4px #ffd400, 0 0 0 4px #14202b; animation: blink .8s steps(2) infinite"></span></button>
@@ -47,16 +47,18 @@ export const html = String.raw`
 </div>
 </div>
 <p style="position: absolute; left: 0; right: 0; top: 392px; margin: 0; text-align: center; animation: show 1s steps(8) .6s backwards"><span style="background: #ffd400; color: #14202b; padding: 5px 14px; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 22px">That's you!</span></p>
-<div style="position: absolute; left: 24px; right: 24px; bottom: 26px; color: #14202b; background: #fdfefe; box-shadow: 0 -6px 0 #0b131a, 0 6px 0 #0b131a, -6px 0 0 #0b131a, 6px 0 0 #0b131a; padding: 24px 20px 20px; display: flex; flex-direction: column; gap: 15px; text-align: center; animation: up .6s steps(10) .9s backwards">
+<div style="position: absolute; left: 24px; right: 24px; bottom: 18px; color: #14202b; background: #fdfefe; box-shadow: 0 -6px 0 #0b131a, 0 6px 0 #0b131a, -6px 0 0 #0b131a, 6px 0 0 #0b131a; padding: 18px 20px 16px; display: flex; flex-direction: column; gap: 11px; text-align: center; animation: up .6s steps(10) .9s backwards">
 <sc-if value="{{ friend }}">
-<h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 40px; line-height: 42px">Found you, {{ name }}!</h1>
-<p style="margin: 0; font-size: 18px; line-height: 25px">We went looking for you because we really want you there. You're invited to see our grad project, <b>Fathom</b>!</p>
+<h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 35px; line-height: 36px">Found you, {{ name }}!</h1>
+<p style="margin: 0; font-size: 17px; line-height: 23px">We went looking for you because we really want you there. You're invited to see our grad project, <b>Fathom</b>!</p>
 </sc-if>
 <sc-if value="{{ doctor }}">
 <h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 38px; line-height: 40px">There you are, {{ name }}!</h1>
-<p style="margin: 0; font-size: 18px; line-height: 25px">We would be so happy to have you with us. You're invited to see our graduation project, <b>Fathom</b>.</p>
+<p style="margin: 0; font-size: 17px; line-height: 23px">We would be so happy to have you with us. You're invited to see our graduation project, <b>Fathom</b>.</p>
 </sc-if>
 <p style="margin: 0; display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: 16px; line-height: 22px"><span style="flex: 1; background: #d3f2dd; padding: 8px 0">Sun 27 Dec</span><span style="flex: 1; background: #d3f2dd; padding: 8px 0">10:30</span><span style="flex: 1; background: #d3f2dd; padding: 8px 0">Room 202</span></p>
+<div style=""><p style="margin: 0 0 4px; text-align: center; font-size: 16px; line-height: 20px">Hosted by the five of us</p>
+<div style="display: flex; justify-content: space-between"><img src="../assets/faces/abdulrahman.png" alt="AbdulRahman" style="width: 48px; height: 48px; background: #0a5148"><img src="../assets/faces/marwan.png" alt="Marwan" style="width: 48px; height: 48px; background: #0a5148"><img src="../assets/faces/emad.png" alt="Emad" style="width: 48px; height: 48px; background: #0a5148"><img src="../assets/faces/hussein.png" alt="Hussein" style="width: 48px; height: 48px; background: #0a5148"><img src="../assets/faces/ziad.png" alt="Ziad" style="width: 48px; height: 48px; background: #0a5148"></div></div>
 <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fathom%20%E2%80%93%20Grad%20Project%201%20discussion&amp;dates=20261227T103000%2F20261227T113000&amp;ctz=Africa%2FCairo&amp;location=Room%20202%2C%20CS&amp;details=Come%20see%20our%20graduation%20project%2C%20Fathom%3A%20could%20it%20be%20shipped%20safely%3F%0A%0AHosted%20by%20Ziad%20Reda%2C%20Marwan%20Ehab%2C%20Omar%20Emad%2C%20AbdulRahman%20Farag%20and%20Abdalrahman%20Hussein." target="_blank" rel="noopener" onClick="{{ say }}" style="display: flex; align-items: center; justify-content: center; box-sizing: border-box; text-decoration: none; border: 0; background: {{ btn }}; box-shadow: inset 0 0 0 4px #14202b; min-height: 56px; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 26px; color: #14202b">{{ btnText }}</a>
 </div>
 <button onClick="{{ again }}" style="position: absolute; right: 12px; top: 4px; min-height: 44px; border: 0; background: #0b131a; color: #ffffff; padding: 0 14px; font-family: 'Pixelify Sans', monospace; font-size: 18px">Replay</button>

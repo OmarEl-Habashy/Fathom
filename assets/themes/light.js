@@ -35,20 +35,20 @@ export const html = String.raw`
 <img src="../assets/img/bg_night.png" alt="" style="position: absolute; left: 0; top: 0; width: 392px; height: 844px">
 <div class="beam" style="position: absolute; left: 0; top: 0; width: 392px; height: 844px"></div>
 <img src="../assets/img/lamp.png" alt="" style="position: absolute; left: 312px; top: 56px; width: 80px; height: 120px">
-<img src="../assets/img/env_flap.png" alt="" style="position: absolute; left: 43px; top: 166px; width: 304px; height: 152px">
-<img src="../assets/img/env_back.png" alt="" style="position: absolute; left: 43px; top: 308px; width: 304px; height: 216px">
-<div style="position: absolute; left: 67px; top: 100px; width: 256px; height: 330px; overflow: hidden">
+<img src="../assets/img/env_flap.png" alt="" style="position: absolute; left: 43px; top: 110px; width: 304px; height: 152px">
+<img src="../assets/img/env_back.png" alt="" style="position: absolute; left: 43px; top: 252px; width: 304px; height: 216px">
+<div style="position: absolute; left: 67px; top: 44px; width: 256px; height: 330px; overflow: hidden">
 <div style="position: absolute; left: 8px; top: 84px; animation: rise 1s steps(14) .7s backwards"><img src="{{ face }}" alt="Pixel portrait of {{ name }}" style="width: 240px; height: 240px; filter: drop-shadow(6px 0 0 #ffefa0) drop-shadow(-6px 0 0 #ffefa0) drop-shadow(0 -6px 0 #ffefa0); animation: {{ hop }}"></div>
 </div>
-<img src="../assets/img/env_front.png" alt="" style="position: absolute; left: 43px; top: 308px; width: 304px; height: 216px">
+<img src="../assets/img/env_front.png" alt="" style="position: absolute; left: 43px; top: 252px; width: 304px; height: 216px">
 <div style="position: absolute; inset: 0; background: #fffdf0; opacity: 0; pointer-events: none; animation: flash .5s steps(5)"></div>
 <sc-if value="{{ coming }}">
 <sc-for list="{{ bits }}" as="b"><span style="position: absolute; left: {{ b.x }}px; top: {{ b.y }}px; width: 12px; height: 12px; background: {{ b.c }}; animation: drop {{ b.t }}s steps(8)"></span></sc-for>
 </sc-if>
-<div style="position: absolute; left: 24px; right: 24px; bottom: 26px; background: #fdfefe; box-shadow: 0 -6px 0 #14202b, 0 6px 0 #14202b, -6px 0 0 #14202b, 6px 0 0 #14202b; padding: 34px 20px 20px; display: flex; flex-direction: column; gap: 14px; text-align: center; animation: up .6s steps(10) 1.3s backwards">
+<div style="position: absolute; left: 24px; right: 24px; bottom: 18px; background: #fdfefe; box-shadow: 0 -6px 0 #14202b, 0 6px 0 #14202b, -6px 0 0 #14202b, 6px 0 0 #14202b; padding: 28px 20px 16px; display: flex; flex-direction: column; gap: 11px; text-align: center; animation: up .6s steps(10) 1.3s backwards">
 <p style="position: absolute; left: 50%; top: -24px; transform: translateX(-50%); margin: 0; white-space: nowrap; background: #14202b; color: #ffd400; padding: 6px 18px; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 28px; line-height: 34px">{{ name }}</p>
 <sc-if value="{{ friend }}">
-<h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 30px; line-height: 32px">You're invited to attend our grad project, Fathom!</h1>
+<h1 style="margin: 0; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 28px; line-height: 30px">You're invited to attend our grad project, Fathom!</h1>
 <p style="margin: 0; font-size: 17px; line-height: 23px">We can't wait to show you what we've been building. We saved you a seat!</p>
 </sc-if>
 <sc-if value="{{ doctor }}">
@@ -56,6 +56,8 @@ export const html = String.raw`
 <p style="margin: 0; font-size: 17px; line-height: 23px">It would mean a lot to us to show you our work. We saved you a seat.</p>
 </sc-if>
 <p style="margin: 0; display: flex; justify-content: space-between; gap: 8px; font-weight: 700; font-size: 16px; line-height: 22px"><span style="flex: 1; background: #ddf1fa; padding: 8px 0">Sun 27 Dec</span><span style="flex: 1; background: #ddf1fa; padding: 8px 0">10:30</span><span style="flex: 1; background: #ddf1fa; padding: 8px 0">Room 202</span></p>
+<div style=""><p style="margin: 0 0 4px; text-align: center; font-size: 16px; line-height: 20px">Hosted by the five of us</p>
+<div style="display: flex; justify-content: space-between"><img src="../assets/faces/abdulrahman.png" alt="AbdulRahman" style="width: 48px; height: 48px; background: #2f86b5"><img src="../assets/faces/marwan.png" alt="Marwan" style="width: 48px; height: 48px; background: #2f86b5"><img src="../assets/faces/emad.png" alt="Emad" style="width: 48px; height: 48px; background: #2f86b5"><img src="../assets/faces/hussein.png" alt="Hussein" style="width: 48px; height: 48px; background: #2f86b5"><img src="../assets/faces/ziad.png" alt="Ziad" style="width: 48px; height: 48px; background: #2f86b5"></div></div>
 <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Fathom%20%E2%80%93%20Grad%20Project%201%20discussion&amp;dates=20261227T103000%2F20261227T113000&amp;ctz=Africa%2FCairo&amp;location=Room%20202%2C%20CS&amp;details=Come%20see%20our%20graduation%20project%2C%20Fathom%3A%20could%20it%20be%20shipped%20safely%3F%0A%0AHosted%20by%20Ziad%20Reda%2C%20Marwan%20Ehab%2C%20Omar%20Emad%2C%20AbdulRahman%20Farag%20and%20Abdalrahman%20Hussein." target="_blank" rel="noopener" onClick="{{ say }}" style="display: flex; align-items: center; justify-content: center; box-sizing: border-box; text-decoration: none; border: 0; background: {{ btn }}; box-shadow: inset 0 0 0 4px #14202b; min-height: 54px; font-family: 'Pixelify Sans', monospace; font-weight: 700; font-size: 25px; color: #14202b">{{ btnText }}</a>
 </div>
 <button onClick="{{ again }}" style="position: absolute; left: 12px; top: 12px; min-height: 44px; border: 0; background: #14202b; color: #ffffff; padding: 0 14px; font-family: 'Pixelify Sans', monospace; font-size: 18px">Replay</button>
