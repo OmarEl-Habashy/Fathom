@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fathom//Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fathom-discussion-20261227@fathom
+DTSTAMP:20261226T000000Z
+DTSTART:20261227T083000Z
+DTEND:20261227T093000Z
+SUMMARY:Fathom – Grad Project 1 discussion
+LOCATION:Room 202\, CS
+DESCRIPTION:Come see our graduation project\, Fathom: could it be
+  shipped safely?\n\nHosted by Ziad Reda\, Marwan Ehab\, Omar Emad\, 
+ AbdulRahman Farag and Abdalrahman Hussein.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fathom discussion
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

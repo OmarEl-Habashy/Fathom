@@ -35,6 +35,10 @@ function plan(node, scope, row, out) {
   for (const { name: a, value } of node.attributes) {
     if (a === 'onclick') item.click = look(scope, hole(value)); else item.attrs[a] = fill(scope, value);
   }
+  if (item.attrs.href?.startsWith('https://calendar.google.com/')) {
+    const { href, target, rel, ...rest } = item.attrs;
+    item.attrs = { ...rest, ...calendar(href) };
+  }
   item.kids = inside(scope, row, []);
   out.push(item);
   return out;
@@ -55,6 +59,18 @@ function patch(parent, items) {
     } else if (node.data !== item.text) node.data = item.text;
     if (parent.childNodes[i] !== node) parent.insertBefore(node, parent.childNodes[i] ?? null);
   });
+}
+
+// "I'm coming!" opens the phone's own calendar where a web page is allowed to, and Google Calendar's page elsewhere
+function calendar(web) {
+  const ua = navigator.userAgent;
+  const apple = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const safari = /Version\/[\d.]+.*Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS|OPT\/|GSA|FBAN|FBAV|Instagram/.test(ua);
+  if (apple && safari) return { href: '../assets/fathom.ics' };
+  if (/Android/.test(ua) && !/; wv\)/.test(ua)) {
+    return { href: `intent://${web.replace('https://', '')}#Intent;scheme=https;package=com.google.android.calendar;S.browser_fallback_url=${encodeURIComponent(web)};end` };
+  }
+  return { href: web, target: '_blank', rel: 'noopener' };
 }
 
 const screen = new (make(Screen))({ guest: name, face: `../assets/faces/${face}.png` });
