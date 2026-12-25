@@ -64,11 +64,14 @@ function draw() {
   patch(stage, items);
 }
 
+// Fit the 390x844 screen inside the phone. Measure the frame, never window.innerWidth:
+// phones report that one too large while something is wider than the page.
+const frame = document.getElementById('frame');
 function fit() {
-  const scale = Math.min(innerWidth / 390, innerHeight / 844);
-  stage.style.transform = `scale(${scale}) translate(-50%, -50%)`;
+  const w = frame.clientWidth, h = frame.clientHeight, scale = Math.min(w / 390, h / 844);
+  stage.style.transform = `translate(${(w - 390 * scale) / 2}px, ${(h - 844 * scale) / 2}px) scale(${scale})`;
 }
-addEventListener('resize', fit);
+new ResizeObserver(fit).observe(frame);
 fit();
 
 // Have every picture ready before the first tap
